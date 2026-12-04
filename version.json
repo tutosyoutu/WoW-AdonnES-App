@@ -5,7 +5,7 @@
   "changelog": "Escaneo paralelo ultraveloz en segundo plano con notificación progresiva en tiempo real y blindaje total contra crasheos por movimiento o interacción en la ventana 'Mis AddOns'.",
   "download_url": "https://github.com/tutosyoutu/WoW-AdonnES-App/releases/download/v1.0.13/WoW_AdonnES_v1.0.13_Update.zip",
   "store_version": "1.0.0.0",
-  "store_release_date": "03/12/2026",
+  "store_release_date": "04/12/2026",
   "store_changelog": "Edición oficial de Microsoft Store con todas las mejoras acumuladas (escaneo paralelo en segundo plano, 5 APIs IA y blindaje de estabilidad).",
-  "store_product_id": ""
+  "store_product_id": "9PK2L8NRZ5J6"
 }
