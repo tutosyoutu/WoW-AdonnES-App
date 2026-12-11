@@ -3,9 +3,9 @@
   "release_date": "28/11/2026",
   "title": "WoW AdonnES v1.0.13",
   "changelog": "Escaneo paralelo ultraveloz en segundo plano con notificación progresiva en tiempo real y blindaje total contra crasheos por movimiento o interacción en la ventana 'Mis AddOns'.",
-  "download_url": "https://github.com/tutosyoutu/WoW-AdonnES-App/releases/download/v1.0.13/WoW_AdonnES_v1.0.13_Update.zip",
-  "store_version": "1.0.5.0",
-  "store_release_date": "10/12/2026",
-  "store_changelog": "🚀 ¡HITO MUNDIAL EN WOW! LLEGA CHAT VIVO: ¡Somos los primeros del mundo en unir gestor de AddOns + traductor bidireccional de chat EN TIEMPO REAL integrado! Lee Susurros, Battle.net, Grupo y Banda en español al instante y responde escribiendo en español para enviarlo automáticamente en el idioma de tu interlocutor (con overlay flotante transparente, bloqueo con 1 clic y comandos /apc). Además incluye re-escaneo automático tras actualizar cualquier AddOn, 7 claves de IA en rotación y nuevas explicaciones en Información.",
+  "download_url": "https://github.com/tutosyoutu/WoW-AdonnES-App/releases/download/v1.0.13/WoW_AddonES_v1.0.13_Update.zip",
+  "store_version": "1.0.6.0",
+  "store_release_date": "11/12/2026",
+  "store_changelog": "🚀 ¡HITO MUNDIAL EN WOW! CHAT VIVO v1.0.6.0: ¡Somos los primeros del mundo en unir gestor de AddOns + traductor bidireccional de chat EN TIEMPO REAL integrado! Ahora mejorado con ventana compacta y minimizable (botón flotante y cierre con X), lectura fiable en cualquier resolución/DPI con doble pase anti-omisiones, cero duplicados, ítems limpios al instante, filtro anti-spam de addons (Questie, DBM, BigWigs, Details...), auto-scroll al final, 7 claves IA ultrarrápidas y re-escaneo automático tras actualizar cualquier AddOn.",
   "store_product_id": "9PK2L8NRZ5J6"
 }
