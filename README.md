@@ -1,7 +1,7 @@
-# AdonnES - Gestor y Traductor de AddOns (v1.0.5.0 — 🚀 ¡Novedad Mundial: Chat Vivo!)
+# AdonnES - Gestor y Traductor de AddOns (v1.0.6.0 — 🚀 ¡Novedad Mundial: Chat Vivo!)
 
 > [!IMPORTANT]
-> ### 🚀 ¡LOS PRIMEROS DEL MUNDO! LLEGA **CHAT VIVO EN TIEMPO REAL** (v1.0.5.0)
+> ### 🚀 ¡LOS PRIMEROS DEL MUNDO! LLEGA **CHAT VIVO EN TIEMPO REAL** (v1.0.6.0)
 > **¡AdonnES da un salto histórico!** Además de gestionar y traducir todos tus AddOns al español, ahora somos **los primeros del mundo** en integrar un **traductor bidireccional de chat EN TIEMPO REAL** directamente dentro de la misma aplicación:
 >
 > * 🌐 **Lee Susurros, Battle.net, Grupo y Banda en español al instante** desde cualquier idioma.
