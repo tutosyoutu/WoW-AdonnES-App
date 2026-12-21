@@ -4,8 +4,8 @@
   "title": "WoW AdonnES v1.0.13",
   "changelog": "Escaneo paralelo ultraveloz en segundo plano con notificación progresiva en tiempo real y blindaje total contra crasheos por movimiento o interacción en la ventana 'Mis AddOns'.",
   "download_url": "https://github.com/tutosyoutu/WoW-AdonnES-App/releases/download/v1.0.13/WoW_AdonnES_v1.0.13_Update.zip",
-  "store_version": "1.0.10.0",
-  "store_release_date": "16/12/2026",
-  "store_changelog": "AdonnES v1.0.10.0: sincronización en tiempo real entre usuarios con AdonnES_PuenteChat v1.0.10.0 (envío y muestra atómica de español original + traducción sin gasto de IA); rotación equilibrada de 6 proveedores con seguimiento persistente de cuota restante (DeepL API Free, Google Apps Script x10, Zhipu AI x10, Groq x10, Gemini x10 y Cloudflare x10); nuevos adaptadores oficiales AutoLooter y BiS-Tooltip sin consumo de IA y mejoras aprendidas en el adaptador genérico.",
+  "store_version": "1.0.14.0",
+  "store_release_date": "21/12/2026",
+  "store_changelog": "AdonnES v1.0.14.0: puente AdonnES_PuenteChat v1.0.14.0 con icono oficial y sincronización Battle.net (BN_WHISPER) sin gasto de IA; acceso directo MSIX nativo por PIDL (sin explorer.exe ni ventanas CMD) con reparación automática; detección en vivo de actualizaciones de Microsoft Store; registro local thread-safe de addons actualizados; prioridad Release con respaldo Beta/Alfa en CurseForge; pestaña de donaciones PayPal y mejoras de velocidad y memoria de idioma en Chat Vivo.",
   "store_product_id": "9PK2L8NRZ5J6"
 }
