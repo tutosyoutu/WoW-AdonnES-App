@@ -4,8 +4,8 @@
   "title": "WoW AdonnES v1.0.13",
   "changelog": "Escaneo paralelo ultraveloz en segundo plano con notificación progresiva en tiempo real y blindaje total contra crasheos por movimiento o interacción en la ventana 'Mis AddOns'.",
   "download_url": "https://github.com/tutosyoutu/WoW-AdonnES-App/releases/download/v1.0.13/WoW_AdonnES_v1.0.13_Update.zip",
-  "store_version": "1.0.14.0",
-  "store_release_date": "21/12/2026",
-  "store_changelog": "AdonnES v1.0.14.0: puente AdonnES_PuenteChat v1.0.14.0 con icono oficial y sincronización Battle.net (BN_WHISPER) sin gasto de IA; acceso directo MSIX nativo por PIDL (sin explorer.exe ni ventanas CMD) con reparación automática; detección en vivo de actualizaciones de Microsoft Store; registro local thread-safe de addons actualizados; prioridad Release con respaldo Beta/Alfa en CurseForge; pestaña de donaciones PayPal y mejoras de velocidad y memoria de idioma en Chat Vivo.",
+  "store_version": "1.0.15.0",
+  "store_release_date": "22/12/2026",
+  "store_changelog": "AdonnES v1.0.15.0 (con AdonnES_PuenteChat v1.0.15.0): nuevos adaptadores oficiales ArcAuras (con 4 submódulos) y ArcUI con diccionarios esES completos y filtro automático del puente ArcUI innecesario al instalar desde CurseForge; actualización completa del adaptador OmniView (v0.2.81: bienvenida, Ayuda, IA, Exportación IA, Catálogo y eventos/consultas del juego); buscador de CurseForge más permisivo (CamelCase, palabras pegadas y orden por coincidencia); tema Sistema (Windows) por defecto junto con Modo Oscuro y Claro con alto contraste; aviso en Ajustes si cambias versión de WoW sin cambiar la carpeta AddOns; borrado automático de submódulos al eliminar un addon principal; eliminación del selector manual de modelo IA (ahora gestionado por rotación automática). Incluye mejoras previas de v1.0.14.0.",
   "store_product_id": "9PK2L8NRZ5J6"
 }
